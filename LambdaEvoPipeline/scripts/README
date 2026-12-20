@@ -1,0 +1,8 @@
+# Processing barcode data for the phage lambda + E. coli barcoded coevolution experiment
+
+Order of operations (after extraction of barcodes with MultiCodes.pl)
+1) `get_stats.py`
+2) `parse_merge_correct_codes.py`
+3) `process_stats.py`
+4) `data_processing.py`
+5) `../notebooks/fitness_calculation.ipynb`

@@ -1,0 +1,74 @@
+Sample_name,Sample_type,Files
+Pellet-Line3-Day3,Pellet,7659_Illumina/7659_001_S82_R1_001.fastq.gz 7659_Illumina/7659_001_S82_R2_001.fastq.gz
+Pellet-Line9-Day3,Pellet,7659_Illumina/7659_002_S83_R1_001.fastq.gz 7659_Illumina/7659_002_S83_R2_001.fastq.gz
+Pellet-Line11-Day3,Pellet,7659_Illumina/7659_003_S84_R1_001.fastq.gz 7659_Illumina/7659_003_S84_R2_001.fastq.gz
+Pellet-Line12-Day3,Pellet,7659_Illumina/7659_004_S85_R1_001.fastq.gz 7659_Illumina/7659_004_S85_R2_001.fastq.gz
+Pellet-Line14-Day3,Pellet,7659_Illumina/7659_005_S86_R1_001.fastq.gz 7659_Illumina/7659_005_S86_R2_001.fastq.gz
+Pellet-Line16-Day3,Pellet,7659_Illumina/7659_006_S87_R1_001.fastq.gz 7659_Illumina/7659_006_S87_R2_001.fastq.gz
+Pellet-Line3-Day6,Pellet,7659_Illumina/7659_007_S88_R1_001.fastq.gz 7659_Illumina/7659_007_S88_R2_001.fastq.gz
+Pellet-Line9-Day6,Pellet,7659_Illumina/7659_008_S89_R1_001.fastq.gz 7659_Illumina/7659_008_S89_R2_001.fastq.gz
+Pellet-Line11-Day6,Pellet,7659_Illumina/7659_009_S90_R1_001.fastq.gz 7659_Illumina/7659_009_S90_R2_001.fastq.gz
+Pellet-Line12-Day6,Pellet,7659_Illumina/7659_010_S91_R1_001.fastq.gz 7659_Illumina/7659_010_S91_R2_001.fastq.gz
+Pellet-Line14-Day6,Pellet,7659_Illumina/7659_011_S92_R1_001.fastq.gz 7659_Illumina/7659_011_S92_R2_001.fastq.gz
+Pellet-Line16-Day6,Pellet,7659_Illumina/7659_012_S93_R1_001.fastq.gz 7659_Illumina/7659_012_S93_R2_001.fastq.gz
+Pellet-Line3-Day11,Pellet,7659_Illumina/7659_013_S94_R1_001.fastq.gz 7659_Illumina/7659_013_S94_R2_001.fastq.gz
+Pellet-Line9-Day11,Pellet,7659_Illumina/7659_014_S95_R1_001.fastq.gz 7659_Illumina/7659_014_S95_R2_001.fastq.gz
+Pellet-Line11-Day11,Pellet,7659_Illumina/7659_015_S96_R1_001.fastq.gz 7659_Illumina/7659_015_S96_R2_001.fastq.gz
+Pellet-Line12-Day11,Pellet,7659_Illumina/7659_016_S97_R1_001.fastq.gz 7659_Illumina/7659_016_S97_R2_001.fastq.gz
+Pellet-Line14-Day11,Pellet,7659_Illumina/7659_017_S98_R1_001.fastq.gz 7659_Illumina/7659_017_S98_R2_001.fastq.gz
+Pellet-Line16-Day11,Pellet,7659_Illumina/7659_018_S99_R1_001.fastq.gz 7659_Illumina/7659_018_S99_R2_001.fastq.gz
+Pellet-Line3-Day15,Pellet,7659_Illumina/7659_019_S100_R1_001.fastq.gz 7659_Illumina/7659_019_S100_R2_001.fastq.gz
+Pellet-Line9-Day15,Pellet,7659_Illumina/7659_020_S101_R1_001.fastq.gz 7659_Illumina/7659_020_S101_R2_001.fastq.gz
+Pellet-Line11-Day15,Pellet,7659_Illumina/7659_021_S102_R1_001.fastq.gz 7659_Illumina/7659_021_S102_R2_001.fastq.gz
+Pellet-Line12-Day15,Pellet,7659_Illumina/7659_022_S103_R1_001.fastq.gz 7659_Illumina/7659_022_S103_R2_001.fastq.gz
+Pellet-Line14-Day15,Pellet,7659_Illumina/7659_023_S104_R1_001.fastq.gz 7659_Illumina/7659_023_S104_R2_001.fastq.gz
+Pellet-Line16-Day15,Pellet,7659_Illumina/7659_024_S105_R1_001.fastq.gz 7659_Illumina/7659_024_S105_R2_001.fastq.gz
+Pellet-Line3-Day20,Pellet,7659_Illumina/7659_025_S106_R1_001.fastq.gz 7659_Illumina/7659_025_S106_R2_001.fastq.gz
+Pellet-Line14-Day20,Pellet,7659_Illumina/7659_029_S107_R1_001.fastq.gz 7659_Illumina/7659_029_S107_R2_001.fastq.gz
+Pellet-Line16-Day20,Pellet,7659_Illumina/7659_030_S108_R1_001.fastq.gz 7659_Illumina/7659_030_S108_R2_001.fastq.gz
+Pellet-Line3-Day26,Pellet,7659_Illumina/7659_031_S109_R1_001.fastq.gz 7659_Illumina/7659_031_S109_R2_001.fastq.gz
+Pellet-Line9-Day26,Pellet,7659_Illumina/7659_032_S110_R1_001.fastq.gz 7659_Illumina/7659_032_S110_R2_001.fastq.gz
+Pellet-Line11-Day26,Pellet,7659_Illumina/7659_033_S111_R1_001.fastq.gz 7659_Illumina/7659_033_S111_R2_001.fastq.gz
+Pellet-Line12-Day26,Pellet,7659_Illumina/7659_034_S112_R1_001.fastq.gz 7659_Illumina/7659_034_S112_R2_001.fastq.gz
+Pellet-Line14-Day26,Pellet,7659_Illumina/7659_035_S113_R1_001.fastq.gz 7659_Illumina/7659_035_S113_R2_001.fastq.gz
+Pellet-Line16-Day26,Pellet,7659_Illumina/7659_036_S114_R1_001.fastq.gz 7659_Illumina/7659_036_S114_R2_001.fastq.gz
+Pellet-Line9-Day29,Pellet,7659_Illumina/7659_037_S115_R1_001.fastq.gz 7659_Illumina/7659_037_S115_R2_001.fastq.gz
+Pellet-Line3-Day29,Pellet,7659_Illumina/7659_038_S116_R1_001.fastq.gz 7659_Illumina/7659_038_S116_R2_001.fastq.gz
+Pellet-Line11-Day29,Pellet,7659_Illumina/7659_039_S117_R1_001.fastq.gz 7659_Illumina/7659_039_S117_R2_001.fastq.gz
+Pellet-Line12-Day29,Pellet,7659_Illumina/7659_040_S118_R1_001.fastq.gz 7659_Illumina/7659_040_S118_R2_001.fastq.gz
+Pellet-Line14-Day29,Pellet,7659_Illumina/7659_041_S119_R1_001.fastq.gz 7659_Illumina/7659_041_S119_R2_001.fastq.gz
+Pellet-Line16-Day29,Pellet,7659_Illumina/7659_042_S120_R1_001.fastq.gz 7659_Illumina/7659_042_S120_R2_001.fastq.gz
+Pellet-MixedLine1-Day31,Pellet,7659_Illumina/7659_043_S121_R1_001.fastq.gz 7659_Illumina/7659_043_S121_R2_001.fastq.gz
+Pellet-MixedLine2-Day31,Pellet,7659_Illumina/7659_044_S122_R1_001.fastq.gz 7659_Illumina/7659_044_S122_R2_001.fastq.gz
+Pellet-MixedLine3-Day31,Pellet,7659_Illumina/7659_045_S123_R1_001.fastq.gz 7659_Illumina/7659_045_S123_R2_001.fastq.gz
+Pellet-MixedLine1-Day33,Pellet,7659_Illumina/7659_046_S124_R1_001.fastq.gz 7659_Illumina/7659_046_S124_R2_001.fastq.gz
+Pellet-MixedLine2-Day33,Pellet,7659_Illumina/7659_047_S125_R1_001.fastq.gz 7659_Illumina/7659_047_S125_R2_001.fastq.gz
+Pellet-MixedLine3-Day33,Pellet,7659_Illumina/7659_048_S126_R1_001.fastq.gz 7659_Illumina/7659_048_S126_R2_001.fastq.gz
+Pellet-MixedLine1-Day36,Pellet,7659_Illumina/7659_049_S127_R1_001.fastq.gz 7659_Illumina/7659_049_S127_R2_001.fastq.gz
+Pellet-MixedLine2-Day36,Pellet,7659_Illumina/7659_050_S128_R1_001.fastq.gz 7659_Illumina/7659_050_S128_R2_001.fastq.gz
+Pellet-MixedLine3-Day36,Pellet,7659_Illumina/7659_051_S129_R1_001.fastq.gz 7659_Illumina/7659_051_S129_R2_001.fastq.gz
+Pellet-HostTime0-1,Pellet,7659_Illumina/7659_052_S130_R1_001.fastq.gz 7659_Illumina/7659_052_S130_R2_001.fastq.gz
+Pellet-HostTime0-2,Pellet,7659_Illumina/7659_053_S131_R1_001.fastq.gz 7659_Illumina/7659_053_S131_R2_001.fastq.gz
+Pellet-ControlLine18-Day10,Pellet,7659_Illumina/7659_054_S132_R1_001.fastq.gz 7659_Illumina/7659_054_S132_R2_001.fastq.gz
+Pellet-ControlLine18-Day20,Pellet,7659_Illumina/7659_055_S133_R1_001.fastq.gz 7659_Illumina/7659_055_S133_R2_001.fastq.gz
+Pellet-ControlLine18-Day30,Pellet,7659_Illumina/7659_056_S134_R1_001.fastq.gz 7659_Illumina/7659_056_S134_R2_001.fastq.gz
+Pellet-MixedControlLine7-Day31,Pellet,7659_Illumina/7659_057_S135_R1_001.fastq.gz 7659_Illumina/7659_057_S135_R2_001.fastq.gz
+Pellet-MixedControlLine7-Day36,Pellet,7659_Illumina/7659_058_S136_R1_001.fastq.gz 7659_Illumina/7659_058_S136_R2_001.fastq.gz
+Lysate-LambdaTime0-1,Lysate,7328_Illumina/7328_001_S96_R1_001.fastq.gz 7328_Illumina/7328_001_S96_R2_001.fastq.gz
+Lysate-Line1-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_1_L1.fastq.gz
+Lysate-Line2-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_2_L2.fastq.gz
+Lysate-Line3-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_3_L3.fastq.gz
+Lysate-Line4-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_4_L4.fastq.gz
+Lysate-Line5-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_5_L5.fastq.gz
+Lysate-Line6-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_6_L6.fastq.gz
+Lysate-Line7-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_7_L7.fastq.gz
+Lysate-Line8-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_8_L8.fastq.gz
+Lysate-Line9-Day27_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11841_1_L9D27.fastq.gz
+Lysate-Line10-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_10_L10.fastq.gz
+Lysate-Line11-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_11_L11.fastq.gz
+Lysate-Line12-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_12_L12.fastq.gz
+Lysate-Line13-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_13_L13.fastq.gz
+Lysate-Line14-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_14_L14.fastq.gz
+Lysate-Line15-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_15_L15.fastq.gz
+Lysate-Line16-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_16_L16.fastq.gz
+Lysate-Line17-Day30_nanopore,Lysate-nanopore-lowdepth,nanopore_lysate/AI-11587_17_L17.fastq.gz

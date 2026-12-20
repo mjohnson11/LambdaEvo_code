@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Intermediate bioinformatics outputs (reproducible from scripts)
+WGS_Pipeline/references/isescan_output/
+WGS_Pipeline/references/NEB10-beta-Tn7-ancestor.gbk
+WGS_Pipeline/references/LambdaEvo_ancestor_12_07_2026.gbk
+WGS_Pipeline/references/LambdaEvo_ancestor_12_07_2026_IS_annotated.gbk

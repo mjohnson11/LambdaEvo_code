@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lambda Coevolution Browser — Focal WGS Lines &amp; Full Cohort</title>
+<link rel="stylesheet" href="browser.css">
+<script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+<!-- Top Header Bar -->
+<header id="top-header">
+  <div class="header-left">
+    <span id="header-title">Lambda Coevolution Browser</span>
+    <nav class="tab-nav" aria-label="Primary views">
+      <button class="tab-btn active" id="tab-browser-btn" data-tab="browser">Browser</button>
+      <button class="tab-btn" id="tab-about-btn" data-tab="about">About</button>
+    </nav>
+    <span class="header-subtitle" id="header-subtitle">6 Focal WGS Lines · Days 0–30 · Bidirectional Barcode ↔ Mutation Cross-Highlighting</span>
+  </div>
+  <div class="header-controls" id="browser-header-controls">
+    <div class="control-group">
+      <label class="bar-label" for="bc-search-input">Barcode:</label>
+      <input type="text" id="bc-search-input" list="bc-datalist" placeholder="Search or pick barcode…">
+      <datalist id="bc-datalist"></datalist>
+      <button id="bc-search-clear" class="icon-btn" title="Clear barcode selection">✕</button>
+    </div>
+    <button class="primary-toggle-btn" id="toggle-extra-btn" title="Lazily load the remaining 11 coevolution lines and 3 control lines to the right">
+      Load other 14 lines →
+    </button>
+  </div>
+</header>
+
+<!-- Compact WGS Filter Bar -->
+<div id="wgs-filter-bar">
+  <div class="control-group">
+    <label class="bar-label" for="wgs-search-input">WGS Search:</label>
+    <input type="text" id="wgs-search-input" value="" placeholder="Gene, locus, product, mutId…">
+    <button id="wgs-search-clear" class="icon-btn" title="Clear WGS search">✕</button>
+  </div>
+  <div class="control-group wgs-presets" title="Exact match on gene_name tokens only">
+    <span class="bar-label">Gene:</span>
+    <button class="chip-btn active" data-gene="">All</button>
+    <button class="chip-btn" data-gene="malT">malT</button>
+    <button class="chip-btn" data-gene="lamB">lamB</button>
+    <button class="chip-btn" data-gene="ompF">ompF</button>
+    <button class="chip-btn" data-gene="ompC">ompC</button>
+    <button class="chip-btn" data-gene="J">J</button>
+  </div>
+  <div class="control-group" id="host-contig-bar">
+    <span class="bar-label">Host contig:</span>
+    <button class="chip-btn active" data-contig="NZ_CP053604_Tn7BC">E. coli chr</button>
+    <button class="chip-btn active" data-contig="LbCas12LOM">LbCas12LOM</button>
+  </div>
+  <div class="control-group">
+    <button class="chip-btn" id="assoc-only-btn" title="Show only WGS mutations with putative driver barcode associations">Has BC assoc</button>
+  </div>
+  <div id="wgs-legend-bar">
+    <!-- Mutation category legend chips injected by browser.js -->
+  </div>
+</div>
+
+<!-- Status / Active Selection Bar -->
+<div id="status-bar">
+  <div id="status-left">
+    <span id="hover-status">Hover over any Muller band, barcode trajectory, or WGS mutation to cross-highlight across lines and linked mutation↔barcode pairs. Click to pin selection.</span>
+  </div>
+  <div id="status-right">
+    <span class="legend-pill"><span class="swatch-line dashed"></span>ompF switch day</span>
+    <span class="legend-pill"><span class="swatch-box" style="background:#f39c12"></span>Hovered</span>
+    <span class="legend-pill"><span class="swatch-box" style="background:#2980b9"></span>Selected (pinned)</span>
+    <span class="legend-pill"><span class="swatch-box" style="background:#d946ef"></span>Linked partner</span>
+  </div>
+</div>
+
+<!-- Collapsed / Hidden Rows Restore Strip -->
+<div id="hidden-rows-bar" class="hidden">
+  <!-- Populated dynamically by browser.js -->
+</div>
+
+<!-- Main Workspace: Horizontally Scrollable Columns Grid + Optional Right Details Sidebar -->
+<main id="workspace">
+  <div id="columns-scroll-container" class="mode-6">
+    <div id="columns-grid">
+      <!-- Populated dynamically by browser.js: sticky left row-label column + line columns -->
+    </div>
+  </div>
+
+  <aside id="wgs-details-card" class="hidden" aria-label="Mutation Details Sidebar">
+    <div class="card-header">
+      <span id="wgs-card-title">Selected Mutation</span>
+      <button id="wgs-card-close" class="icon-btn" title="Close sidebar and clear pinned mutation">✕</button>
+    </div>
+    <div id="wgs-card-body"></div>
+  </aside>
+</main>
+
+<!-- About Tab View -->
+<section id="about-section" class="hidden" aria-label="About this browser">
+  <div class="about-card">
+    <h1>About the Lambda Coevolution Data Browser</h1>
+    <p class="about-lead">
+      Interactive companion data browser for the bacteriophage &lambda; &ndash; <em>E. coli</em> coevolution study.
+      A link to the preprint on bioRxiv will be added here once posted.
+    </p>
+
+    <div class="about-schematic">
+      <img src="assets/Fig1schematic.png" alt="Experimental schematic">
+    </div>
+
+    <h2>Data &amp; Filtering Summary</h2>
+    <ul class="about-list">
+      <li>
+        <strong>Sample exclusion:</strong> Low-quality or excluded sequencing samples are omitted according to
+        <code>LambdaEvo_sample_stats_and_exclusion.csv</code> before computing pooled frequencies and plotting trajectories.
+      </li>
+      <li>
+        <strong>Muller plots (phage &amp; host):</strong> Include barcodes reaching peak frequency &gt; <code>10<sup>&minus;3</sup></code>
+        in that line. Primary rows show phage in <span class="tag-lysate">Lysate</span> and host in <span class="tag-pellet">Pellet</span>;
+        cross-fraction Muller rows &mdash; <em>Host Muller (<span class="tag-lysate">Lysate</span>*)</em> and
+        <em>Phage Muller (<span class="tag-pellet">Pellet</span>*)</em> (hidden by default) &mdash; can be collapsed or expanded from the strip above the plots.
+      </li>
+      <li>
+        <strong>Logit barcode frequency plots:</strong> Include barcodes reaching peak frequency &gt; <code>10<sup>&minus;4</sup></code>
+        in that line (excluding Day 0 when later days exist), plus any barcode linked to a putative driver mutation in that line
+        (<span class="tag-lysate">Lysate</span> for phage, <span class="tag-pellet">Pellet</span> for host).
+      </li>
+      <li>
+        <strong>Host log lysis ratio:</strong> Displays host barcodes with at least 2 finite log<sub>10</sub> lysis ratio timepoints (clipped to [&minus;4, +4] for display).
+      </li>
+      <li>
+        <strong>Whole-genome sequencing (WGS):</strong> Shows all filtered, merged <code>breseq</code> allele frequency trajectories
+        from the 6 focal coevolution lines (plus host WGS for <em>Control Line 18</em>), split into Lambda phage (<code>Lambda_manual</code>)
+        and host (<code>NZ_CP053604_Tn7BC</code> chromosome + <code>LbCas12LOM</code> plasmid) rows.
+      </li>
+      <li>
+        <strong>Mutation &harr; Barcode links:</strong> Bidirectional cross-highlighting uses all 36 putative driver mutation&ndash;barcode associations
+        (24 host, 12 phage), reporting the 1-to-1 <em>r</em><sup>2</sup> correlation in tooltips and the mutation details sidebar.
+      </li>
+    </ul>
+
+    <h2>How to Use</h2>
+    <ul class="about-list">
+      <li><strong>Cross-highlighting:</strong> Hover over any Muller band, barcode trajectory, or WGS mutation to highlight it across lines along with any linked partner (shown in magenta). Click to pin a selection and open mutation details.</li>
+      <li><strong>Exact gene chips vs. search:</strong> Quick-filter buttons (<code>malT</code>, <code>lamB</code>, <code>ompF</code>, <code>ompC</code>, <code>J</code>) match exact tokens in <code>gene_name</code> only (so <code>malT</code> excludes <code>lamB</code>). The search box performs broad substring matching across gene name, locus tag, product description, and <code>mutId</code>.</li>
+      <li><strong>Full cohort:</strong> Click <em>&ldquo;Load other 14 lines &rarr;&rdquo;</em> in the header to lazily fetch the remaining 11 coevolution lines and 3 phage-free control lines, then scroll right.</li>
+      <li><strong>Collapsible rows:</strong> Use the <code>&minus;</code> button on any row label to hide that row, and click its pill in the hidden-rows strip to restore it.</li>
+    </ul>
+
+    <div class="about-credits">
+      Built by <strong>Milo Johnson</strong> using <strong>Gemini Neon</strong>.
+    </div>
+  </div>
+</section>
+
+<div id="tooltip"></div>
+
+<script src="browser.js"></script>
+</body>
+</html>

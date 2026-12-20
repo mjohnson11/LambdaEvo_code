@@ -1,0 +1,47 @@
+LOCUS       Tn7_pRH90               1923 bp ds-DNA     linear       28-MAY-2026
+DEFINITION  .
+FEATURES             Location/Qualifiers
+     mobile_element  1..166
+                     /label="Tn7L"
+                     /note="label: Tn7L note: pLannotate note: /database=snapgene note: /fragment=False note: /identity=100.0 note: /match_length=100.0 note: /other=mobile_element"
+     CDS             complement(520..1311)
+                     /label="neo"
+                     /note="codon_start: 1 label: neo note: pLannotate note: /database=swissprot note: /fragment=False note: /identity=100.0 note: /match_length=100.0 note: /other=CDS transl_table: 1 translation: MIEQDGLHAGSPAAWVERLFGYDWAQQTIGCSDAAVFRLSAQGRPVLFVKTDLSGALNELQDEAARLSWLATTGVPCAAVLDVVTEAGRDWLLLGEVPGQDLLSSHLAPAEKVSIMADAMRRLHTLDPATCPFDHQAKHRIERARTRMEAGLVDQDDLDEEHQGLAPAELFARLKARMPDGEDLVVTHGDACLPNIMVENGRFSGFIDCGRLGVADRYQDIALATRDIAEELGGEWADRFLVLYGIAAPDSQRIAFYRLLDEFF"
+     mobile_element  1725..1923
+                     /label="Tn7R (fragment)"
+                     /note="label: Tn7R (fragment) note: pLannotate note: /database=snapgene note: /fragment=True note: /identity=100.0 note: /match_length=88.4 note: /other=mobile_element"
+ORIGIN
+        1 tgtgggcgga caaaatagtt gggaactggg aggggtggaa atggagtttt taaggattat
+       61 ttagggaaga gtgacaaaat agatgggaac tgggtgtagc gtcgtaagct aatacgaaaa
+      121 ttaaaaatga caaaatagtt tggaactaga tttcacttat ctggttagcc gacgtgggcc
+      181 gctcgctggt cgacctgcag cgtacgNNNN NNNNNNNNNN NNNNNNagag acctcgtgga
+      241 catctatcct cgaattgggg atcttgaagt acctattccg aagttcctat tctctagaaa
+      301 gtataggaac ttcagagcgc ttttgaagct gatgtgctta aaaacttact caatggaatt
+      361 ctagatcgaa ttggccgcgg ctctataaac gcagaaaggc ccacccgaag gtgagccagt
+      421 gtgactctag tagagagcgt tcaccgacaa acaacagata aaacgaaagg cccagtcttt
+      481 cgactgagcc tttcgtttta tttgatgcct ggcagctcag aagaactcgt caagaaggcg
+      541 atagaaggcg atgcgctgcg aatcgggagc ggcgataccg taaagcacga ggaagcggtc
+      601 agcccattcg ccgccaagct cttcagcaat atcacgggta gccaacgcta tgtcctgata
+      661 gcggtccgcc acacccagcc ggccacagtc gatgaatcca gaaaagcggc cattttccac
+      721 catgatattc ggcaagcagg catcgccatg ggtcacgacg agatcctcgc cgtcgggcat
+      781 ccgcgccttg agcctggcga acagttcggc tggcgcgagc ccctgatgct cttcgtccag
+      841 atcatcctga tcgacaagac cggcttccat ccgagtacgt gctcgctcga tgcgatgttt
+      901 cgcttggtgg tcgaatgggc aggtagccgg atcaagcgta tgcagccgcc gcattgcatc
+      961 agccatgatg gatactttct cggcaggagc aaggtgagat gacaggagat cctgccccgg
+     1021 cacttcgccc aatagcagcc agtcccttcc cgcttcagtg acaacgtcga gcacagctgc
+     1081 gcaaggaacg cccgtcgtgg ccagccacga tagccgcgct gcctcgtctt ggagttcatt
+     1141 cagggcaccg gacaggtcgg tcttgacaaa aagaaccggg cgcccctgcg ctgacagccg
+     1201 gaacacggcg gcatcagagc agccgattgt ctgttgtgcc cagtcatagc cgaatagcct
+     1261 ctccacccaa gcggccggag aacctgcgtg caatccatct tgttcaatca tcagaaacga
+     1321 tcctcatcct gtctcttgat cagatcttga tcccctgcgc catcagatcc ttggcggcaa
+     1381 gaaagccatc cagtttactt tgcagggctt cccaacctta ccagagggcg ccccagctgg
+     1441 caattccggt tcgcttgctg tccataaaac cgcccagtct agctatcgcc atgtaagccc
+     1501 actgcaagct actgaagaac attgttcgat ccattgctgt tgacaaaggg aatcagggga
+     1561 tcttgaagtt cctattccga agttcctatt ctctagaaag tataggaact tcagagcgct
+     1621 tttgaagcta attcgatcat gcatgagctc actagtggat cccccgggct gcaggaattc
+     1681 ctcgagaagc ttgggcccgg tacctcgcga aggccttgca ggccccacgc ccctctttaa
+     1741 tacgacgggc aatttgcact tcagaaaatg aagagtttgc tttagccata acaaaagtcc
+     1801 agtatgcttt ttcacagcat aactggactg atttcagttt acaactattc tgtctagttt
+     1861 aagactttat tgtcatagtt tagatctatt ttgttcagtt taagacttta ttgtccgccc
+     1921 aca
+//
